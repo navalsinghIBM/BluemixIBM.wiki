@@ -1,6 +1,6 @@
 Welcome to the BluemixIBM wiki!
 
-
+**Natural Language Understanding**
 AlchemyAPI is now Natural Language Understanding.
 
 https://www.ibm.com/watson/developercloud/natural-language-understanding.html 
